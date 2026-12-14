@@ -1,6 +1,6 @@
 # Octávio Teodoro
 
-**Data Science student & Web Analytics Specialist | Founder of [Seenby](https://seenby.com.br/en)**
+**Data Science student & Web Analytics Specialist | [Seenby](https://seenby.com.br/en)**
 
 I'm a final-year Data Science student at Fatec Rubens Lara, working at the intersection of data, engineering, and marketing. Through Seenby, I help e-commerce businesses scale with reliable tracking (including server-side), data automation, and business intelligence.
 
