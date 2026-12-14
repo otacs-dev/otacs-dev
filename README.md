@@ -1,8 +1,8 @@
 # Octávio Teodoro
 
-**Data Science student & Web Analytics Specialist | [Seenby](https://seenby.com.br/en)**
+**Data Science & Web Analytics | [Seenby](https://seenby.com.br/en)**
 
-I'm a final-year Data Science student at Fatec Rubens Lara, working at the intersection of data, engineering, and marketing. Through Seenby, I help e-commerce businesses scale with reliable tracking (including server-side), data automation, and business intelligence.
+I'm a Data Science student at Fatec Rubens Lara, working at the intersection of data, engineering, and marketing. Through Seenby, I help e-commerce businesses scale with reliable tracking (including server-side), data automation, and business intelligence.
 
 Beyond consulting, I'm interested in system automation, infrastructure, open-source development, and machine learning.
 
